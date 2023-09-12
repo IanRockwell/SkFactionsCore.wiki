@@ -1,6 +1,6 @@
 # SkFactionsCore Wiki
 
-Welcome to the SkFactionsCore Wiki! This is the central hub for all documentation related to our open-source factions core. Below, you'll find links to individual feature pages to help you navigate and learn more about each aspect of our script.
+Welcome to the SkFactionsCore Wiki! This is the central hub for all documentation related to our open-source factions core. Below, you'll find links to individual feature pages to help you navigate and learn more about each aspect of our core.
 
 ## Features
 
