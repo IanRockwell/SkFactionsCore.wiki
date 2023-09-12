@@ -1,6 +1,6 @@
 **Sandbots on Faction Servers**
 
-Sandbots are commonly found on most faction servers. Here's a brief overview:
+Sandbots are commonly found on most faction servers. Here's a brief overview of our version:
 
 ### Giving Sandbots
 - You can grant sandbots to players using `/sandbot give <player> <amount?1>` (Requires permission: fc.sandbot.admin).
