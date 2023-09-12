@@ -1,5 +1,3 @@
-Certainly, here's a more concise and clear version of the Sandbot wiki page:
-
 **Sandbots on Faction Servers**
 
 Sandbots are commonly found on most faction servers. Here's a brief overview:
