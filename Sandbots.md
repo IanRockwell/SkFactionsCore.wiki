@@ -1,4 +1,4 @@
-Sandbots are a common feature found on most factions servers, and here is our rendition of it!
+## Sandbots are a common feature found on most factions servers, and here is our rendition of it!
 ![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/4ccacccf-7935-424a-92f0-135c5021eaa2)
 
 You can give your players sandbots with /sandbot give <player> <amount?1>
