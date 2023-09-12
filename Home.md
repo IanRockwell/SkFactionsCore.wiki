@@ -4,7 +4,7 @@ Welcome to the SkFactionsCore Wiki! This is the central hub for all documentatio
 
 ## Features
 
-1. [Sandbots](link-to-feature1-wiki-page)
+1. [Sandbots](https://github.com/IanRockwell/SkFactionsCore/wiki/Sandbots)
    - Automatically place sand for your cannons!
 
 ## Contributing
