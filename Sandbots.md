@@ -128,4 +128,4 @@ gui:
       - "&7View and manage all sandbots"
       - "&7your faction has placed down."
       - ""
-      - "&eClick to open the sandbot list menu."```
+      - "&eClick to open the sandbot list menu."
