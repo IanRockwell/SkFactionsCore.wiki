@@ -2,9 +2,8 @@
 
 Genbuckets are commonly found on most faction servers. Here's a brief overview of our version:
 
-Genbuckets are infinite, and only charge the player when they're placed
-
 ### Genbucket
+- Genbuckets are infinite, and only charge the player when they're placed
 - Genbuckets are obtained via the __/gen__ menu, which is fully configurable
 
 ![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/3816fa9e-ec0a-4e61-8996-036ee70651ea)
