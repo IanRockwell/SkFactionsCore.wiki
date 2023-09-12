@@ -1,20 +1,28 @@
+Certainly, here's a more concise and clear version of the Sandbot wiki page:
 
+**Sandbots on Faction Servers**
 
-## Sandbots are a common feature found on most factions servers, and here is our rendition of it!
-![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/4ccacccf-7935-424a-92f0-135c5021eaa2)
+Sandbots are commonly found on most faction servers. Here's a brief overview:
 
-You can give your players sandbots with /sandbot give <player> <amount?1> (Permission: fc.sandbot.admin)
+### Giving Sandbots
+- You can grant sandbots to players using `/sandbot give <player> <amount?1>` (Requires permission: fc.sandbot.admin).
 
-Your players can also view their faction's sandbots with /f sandbot
+### Viewing Faction Sandbots
+- Players can check their faction's sandbots with `/f sandbot`.
 
-## You can right click on a sandbot after placing it down to open the menu
+### Sandbot Menu
+- Right-clicking on a placed sandbot opens a menu with options. Here are some images of the menu:
+
 ![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/a2c1a688-b08a-4c4e-b6b3-7da0e9c93c47)
 ![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/10057f7d-7b6d-480b-b03c-afca22389caf)
 ![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/8e11c83b-df4f-4cec-85d6-72691e4952af)
 ![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/a45c7dda-45cf-41a6-ac0e-74568a592f11)
 ![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/a8ffc2e4-f7e7-41e2-962e-9e1911513264)
 
-## Our sandbots are fully configurable within the sandbots.yml file.
+### Configuration
+- You can customize sandbots in the `sandbots.yml` configuration file.
+
+That's the essential information about sandbots. Enjoy raiding with these helpful tools!
 
 ```
 messages:
