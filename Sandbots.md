@@ -2,7 +2,8 @@ Sandbots are a common feature found on most factions servers, and here is our re
 
 Our sandbots are fully configurable within the sandbots.yml file.
 
-```messages:
+```
+messages:
     must-be-in-a-faction: '&cYou must be in a faction to place a sandbot.'
     sandbot-menu-must-be-in-a-faction: '&cYou must be in a faction to use this command.'
     no-sandbots-placed: '&cYour faction does not have any sandbots currently placed.'
