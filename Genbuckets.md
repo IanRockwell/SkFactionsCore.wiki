@@ -168,4 +168,4 @@ buckets:
       - "&7  Block: &fLava"
       - "&7  Direction: &fDown"
       - "&7  Cost (per): &a$10000"
-      - ""```
+      - ""
