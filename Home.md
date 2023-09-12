@@ -10,8 +10,11 @@ Welcome to the SkFactionsCore Wiki! This is the central hub for all documentatio
 2. [Genbuckets](https://github.com/IanRockwell/SkFactionsCore/wiki/Genbuckets)
    - Make your bases with ease!
 
-2. [Freecam](https://github.com/IanRockwell/SkFactionsCore/wiki/Freecam)
+3. [Freecam](https://github.com/IanRockwell/SkFactionsCore/wiki/Freecam)
    - An alternative to the Freecam cheat. When the player executes a specific command, their gamemode will automatically change to spectator, and an NPC will take their place temporarily. If this NPC is damaged they will teleported back.
+
+4. [Graceperiod](https://github.com/IanRockwell/SkFactionsCore/wiki/Graceperiod)
+   - Give your players a chance to setup their bases before TNT enables!
 
 ## Support and Feedback
 
