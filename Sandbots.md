@@ -1,4 +1,12 @@
 Sandbots are a common feature found on most factions servers, and here is our rendition of it!
+![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/4ccacccf-7935-424a-92f0-135c5021eaa2)
+
+You can right click on a sandbot after placing it down to open the menu
+![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/a2c1a688-b08a-4c4e-b6b3-7da0e9c93c47)
+![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/10057f7d-7b6d-480b-b03c-afca22389caf)
+![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/8e11c83b-df4f-4cec-85d6-72691e4952af)
+![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/a45c7dda-45cf-41a6-ac0e-74568a592f11)
+![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/a8ffc2e4-f7e7-41e2-962e-9e1911513264)
 
 Our sandbots are fully configurable within the sandbots.yml file.
 
