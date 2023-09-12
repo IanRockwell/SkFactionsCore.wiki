@@ -4,6 +4,7 @@ Graceperiod is commonly found on most faction servers. Here's a brief overview o
 
 ### Freecam
 - Can be enabled with `/grace start` and disabled with `/grace end` (Requires permission: fc.grace.admin).
+- All explosions are cancelled while graceperiod is active and enabled.
 - Configure the length of the graceperiod, in which it will automatically expire after the duration is up.
 - Configure all messages
 
