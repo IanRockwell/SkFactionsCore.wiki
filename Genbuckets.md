@@ -12,7 +12,7 @@ Genbuckets are infinite, and only charge the player when they're placed
 ### Configuration
 - You can customize genbuckets in the `genbuckets.yml` configuration file.
 
-That's the essential information about genbuckets. Enjoy raiding with these helpful tools!
+That's the essential information about genbuckets. Enjoy base building with these helpful tools!
 
 ```
 messages:
