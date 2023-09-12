@@ -1,6 +1,10 @@
 Sandbots are a common feature found on most factions servers, and here is our rendition of it!
 ![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/4ccacccf-7935-424a-92f0-135c5021eaa2)
 
+You can give your players sandbots with /sandbot give <player> <amount?1>
+
+Your players can also view their faction's sandbots with /f sandbot
+
 You can right click on a sandbot after placing it down to open the menu
 ![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/a2c1a688-b08a-4c4e-b6b3-7da0e9c93c47)
 ![image](https://github.com/IanRockwell/SkFactionsCore/assets/143136750/10057f7d-7b6d-480b-b03c-afca22389caf)
